@@ -18,19 +18,19 @@ public class Problems {
 //        System.out.println("1st num " + n1 + " 2nd num " +  n2 + " 3rd num " + n3);
 
         // Question2.
-        System.out.println("enter your 1st number : ");
-        float m1 = pr.nextFloat();
-        System.out.println("enter your 2nd number : ");
-        float m2 = pr.nextFloat();
-        System.out.println("enter your 3rd number : ");
-        float m3 = pr.nextFloat();
-
-        float sum = m1+m2+m3;
-        System.out.println(sum/30);
+//        System.out.println("enter your 1st number : ");
+//        float m1 = pr.nextFloat();
+//        System.out.println("enter your 2nd number : ");
+//        float m2 = pr.nextFloat();
+//        System.out.println("enter your 3rd number : ");
+//        float m3 = pr.nextFloat();
+//
+//        float sum = m1+m2+m3;
+//        System.out.println(sum/30);
 
         // Question3.
         System.out.println("What is your name?");
-        pr.nextLine();
+//        pr.nextLine();
         String name = pr.nextLine();
         System.out.println("GOOD MORNING " + name);
 
@@ -40,6 +40,12 @@ public class Problems {
         float wt = pr.nextFloat();
         float gr = wt * 1000;
         System.out.println("weight in grams = " + gr + "grams");
+
+        //Question5.
+        System.out.println("enter your number : ");
+        Scanner pr2 = new Scanner(System.in);
+        System.out.println(pr2.hasNextInt());
+
 
 
 
