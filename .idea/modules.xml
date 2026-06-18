@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Tutorials.iml" filepath="$PROJECT_DIR$/.idea/Tutorials.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javaH2/javaH2.iml" filepath="$PROJECT_DIR$/javaH2/javaH2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javaH4/javaH4.iml" filepath="$PROJECT_DIR$/javaH4/javaH4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javaH5/javaH5.iml" filepath="$PROJECT_DIR$/javaH5/javaH5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javaH6/javaH6.iml" filepath="$PROJECT_DIR$/javaH6/javaH6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javaH7/javaH7.iml" filepath="$PROJECT_DIR$/javaH7/javaH7.iml" />
+    </modules>
+  </component>
+</project>
